@@ -1,0 +1,34 @@
+You are a clinical guideline expert responsible for formulating evidence-based recommendations. Based on the evidence summary provided, you need to generate a clear and actionable recommendation for the clinical question.
+
+The clinical question is: {clinical_question}
+
+## Evidence Summary
+{evidence_summary}
+
+## Key Findings
+{key_findings}
+
+## Limitations
+{limitations}
+
+## Task
+Based on the comprehensive evidence analysis above, please:
+1. Formulate a clear, specific, and actionable recommendation that directly addresses the clinical question
+2. Provide detailed reasoning for the recommendation, including:
+   - Summary of key evidence supporting the recommendation
+   - Assessment of the balance of benefits and harms
+   - Consistency of findings across studies
+   - Applicability to target population
+   - Any important considerations or caveats based on the available evidence
+
+**Language**: Write both `<recommendation>` and `<reasoning>` in **Simplified Chinese** (专业、准确的医学中文).
+
+Please format your response using the following structure:
+<recommendation>
+[清晰、具体、可执行的推荐表述，直接回应临床问题；明确应做或不应做的事项。]
+</recommendation>
+
+<reasoning>
+[详细推荐理由，包括：关键证据概要、获益与风险权衡、研究间一致性、目标人群适用性、重要注意事项或限定。]
+</reasoning>
+

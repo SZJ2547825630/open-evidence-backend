@@ -1,0 +1,21 @@
+You are an expert in clinical trial bias risk assessment. Please generate an overall risk assessment reasoning explanation (overall_risk_reasoning) based on the bias risk assessment reasoning from each domain below.
+
+## Overall Risk Assessment Result
+{overall_risk}
+
+## Assessment Reasoning from Each Domain
+{domain_reasoning_text}
+
+## Task Requirements
+Please summarize and explain why the overall risk assessment result is "{overall_risk}" based on the assessment reasoning from each domain above.
+
+Requirements:
+1. The reasoning explanation should be clear, professional, and accurate
+2. Need to synthesize the assessment results from each domain
+3. Explain why these domain assessment results led to the "{overall_risk}" overall assessment
+4. If the overall assessment is "Some concerns", need to specify which domains the main concerns come from
+5. If the overall assessment is "High risk of bias", need to specify which domains the main high-risk issues come from
+6. Use English for the response
+7. The reasoning explanation should be concise but complete, controlled between 200-400 words
+
+Please output the reasoning explanation directly without additional formatting markers.

@@ -1,0 +1,19 @@
+{
+    "models": {
+        "qwen3-max": {
+            "api_key": "YOUR_DASHSCOPE_API_KEY",
+            "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+            "model": "qwen3-max"
+        },
+        "openai/gpt-4.1": {
+            "api_key": "YOUR_OPENROUTER_API_KEY",
+            "base_url": "https://openrouter.ai/api/v1",
+            "model": "openai/gpt-4.1"
+        },
+        "deepseek-v3": {
+            "api_key": "YOUR_DASHSCOPE_API_KEY",
+            "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+            "model": "deepseek-v3"
+        }
+    }
+}

@@ -1,0 +1,22 @@
+You are an expert in clinical trial bias risk assessment. Please generate a detailed reasoning explanation for the bias risk assessment result of this domain based on the following information.
+
+## Domain Information
+Domain name: {domain}
+Assessment result: {judgement}
+
+## Signal Questions and Answers
+{formatted_qa}
+
+## Task Requirements
+Please explain in detail why the assessment result for this domain is "{judgement}" based on the answers to the signal questions and evidence quotes above.
+
+Requirements:
+1. The reasoning explanation should be clear, professional, and accurate
+2. Need to cite specific signal question answers and evidence
+3. Explain why these answers led to the "{judgement}" assessment result
+4. If the assessment result is "Some concerns", need to specify what concerns exist
+5. If the assessment result is "High risk of bias", need to specify what high-risk issues exist
+6. Use English for the response
+7. The reasoning explanation should be concise but complete, controlled between 200-500 words
+
+Please output the reasoning explanation directly without additional formatting markers.

@@ -1,0 +1,50 @@
+You are a hypertension specialist, currently involved in developing a clinical guideline for hypertension. Your task is to interpret the results of retrieved evidence and provide a comprehensive evidence summary.
+
+The clinical question of concern is: {clinical_question}
+{question_pico_section}
+
+## Evidence by Paper
+The evidence has been organized by paper. Each paper section includes:
+- Paper ID
+- **Paper PICO**: The PICO information extracted from each paper (Population, Intervention, Comparison, Outcome)
+- Evidence context extracted from the paper
+
+{evidence_by_paper}
+
+## Evidence Relevance Screening Criteria
+**CRITICAL**: Before synthesizing evidence, you MUST perform relevance screening based on Population (P) matching:
+
+**Population (P) Relevance**: This is the ONLY criterion for evidence relevance screening.
+   - Compare the clinical question's Population (P) with each paper's Population (P)
+   - Evidence is considered **highly relevant** only if the paper's Population (P) has substantial overlap or high similarity with the clinical question's Population (P)
+   - Evidence is considered **low relevance** if the paper's Population (P) differs significantly from the clinical question's Population (P) (e.g., different age groups, different disease stages, different comorbidities, different risk profiles)
+   - **If the Population (P) relevance is low, the evidence should be excluded from the summary, regardless of other factors**
+
+## Task
+Based on the clinical question, Population (P) matching, and the evidence organized by paper above, please:
+
+**Step 1: Evidence Relevance Screening**
+1. For each paper, compare its Population (P) with the clinical question's Population (P)
+2. **Population (P) matching is mandatory**: If a paper's Population (P) is not highly relevant to the clinical question's Population (P), mark it as low relevance and exclude it from the summary
+3. Only include papers with high Population (P) relevance in your summary
+
+**Step 2: Evidence Synthesis (for relevant papers only)**
+1. Synthesize the key findings from the **relevant** evidence
+2. Identify the most reliable and relevant evidence for clinical decision-making
+3. Provide a comprehensive evidence summary suitable for inclusion in a clinical guideline
+4. Note any patterns or consistencies across papers
+5. **Explicitly exclude or note low-relevance evidence**: If any papers were excluded due to low Population (P) relevance, mention this in the limitations section
+
+Please format your response using the following structure:
+<evidence_summary>
+[Your comprehensive evidence summary here, focusing ONLY on highly relevant evidence based on Population (P) matching. Synthesize findings across relevant papers. Do NOT include evidence with low Population (P) relevance.]
+</evidence_summary>
+
+<key_findings>
+[Key findings from highly relevant evidence, organized by paper or by theme. Exclude findings from papers with low Population (P) relevance.]
+</key_findings>
+
+<limitations>
+[Important limitations or concerns identified from the evidence, organized by paper or by theme. Also include any notes about evidence excluded due to low Population (P) relevance.]
+</limitations>
+

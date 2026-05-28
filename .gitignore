@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+.venv/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 含 API 密钥的本地配置（仓库内仅保留 *.example.json）
+app/services/model_config.json
+app/services/RAG_services/RAG_Model/reranking/rerank_api_providers.json
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志
+*.log
+logs/
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 项目特定
+app.db
+
+tests/data/
+
+scripts/data/
+
+# 华为云服务器临时文件
+app/services/RAG_services/model/splade-v3/
+cache/extraction_results
+更新命令.md

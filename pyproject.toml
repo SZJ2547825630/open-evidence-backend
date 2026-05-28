@@ -1,0 +1,99 @@
+[tool.poetry]
+name = "open-evidence-backend"
+version = "1.0.0"
+description = "FastAPI 后端服务"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+# 依赖版本说明（最后更新：2025-01-14）
+# - FastAPI: 升级到 >=0.115.0 以解决与 Pydantic 2.12+ 的兼容性问题
+# - LangChain: 升级到 1.x 版本以支持更新的 packaging
+# - NumPy: 移除 <2.0.0 限制，支持 NumPy 2.x
+# - langchain-text-splitters: 需要单独安装 ^1.1.0（LangChain 1.x 中文本分割器是独立包）
+# - langchain-huggingface: 暂时移除（与 LangChain 1.x 不兼容，使用 langchain_community.embeddings.HuggingFaceEmbeddings）
+# - sentence-transformers: 需要安装 ^5.2.0（HuggingFaceEmbeddings 依赖）
+# - packaging: 明确指定 >=24.2,<26.0 以避免被降级到 23.2
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.115.0"
+uvicorn = {extras = ["standard"], version = "^0.32.0"}
+sqlalchemy = "^2.0.23"
+pymysql = "^1.1.0"
+psycopg2-binary = "^2.9.9"
+pydantic = "^2.5.0"
+pydantic-settings = "^2.1.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.6"
+python-dotenv = "^1.0.0"
+email-validator = "^2.1.0"
+langchain = "^1.0.0"
+langchain-openai = "^0.3.0"
+langchain-community = "^0.3.0"
+langchain-text-splitters = "^1.1.0"  # LangChain 1.x 中文本分割器是独立包
+# langchain-huggingface = "^0.0.1"  # 暂时注释，因为与 langchain 1.x 不兼容，使用 langchain_community.embeddings.HuggingFaceEmbeddings
+chromadb = "0.6.3"
+rank-bm25 = "^0.2.2"
+numpy = ">=1.24.0"
+transformers = "^4.30.0"
+torch = "^2.0.0"
+sentencepiece = "^0.1.99"
+sentence-transformers = "^5.2.0"
+packaging = ">=24.2,<26.0"  # 明确指定 packaging 版本，避免被降级到 23.2（支持 24.2-25.x）
+xmltodict = "^1.0.2"
+msgpack = "^1.1.2"
+flagembedding = "^1.3.5"
+langgraph = "^1.0.0"
+pymongo = "^4.6.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+pytest-asyncio = "^0.21.1"
+black = "^23.11.0"
+flake8 = "^6.1.0"
+mypy = "^1.7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py310']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[[tool.poetry.source]]
+name = "mirrors"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple/"
+priority = "primary"

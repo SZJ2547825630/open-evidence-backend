@@ -1,0 +1,101 @@
+[
+  {
+    "doc_id": "10",
+    "summary": ["\n Objective  \n To assess the effect of antihypertensive treatment on mortality and cardiovascular morbidity in people with diabetes mellitus, at different blood pressure levels.  \nDesign  \n Systematic review and meta-analyses of randomised controlled trials.  \nData sources  \nCENTRAL, Medline, Embase, and BIOSIS were searched using highly sensitive search strategies. When data required according to the protocol were missing but trials were potentially eligible, we contacted researchers, pharmaceutical companies, and authorities.  \nEligibility criteria  \n Randomised controlled trials including 100 or more people with diabetes mellitus, treated for 12 months or more, comparing any antihypertensive agent against placebo, two agents against one, or different blood pressure targets.  \nResults  \n 49 trials, including 73 738 participants, were included in the meta-analyses. Most of the participants had type 2 diabetes. If baseline systolic blood pressure was greater than 150 mm Hg, antihypertensive treatment reduced the risk of all cause mortality (relative risk 0.89, 95% confidence interval 0.80 to 0.99), cardiovascular mortality (0.75, 0.57 to 0.99), myocardial infarction (0.74, 0.63 to 0.87), stroke (0.77, 0.65 to 0.91), and end stage renal disease (0.82, 0.71 to 0.94). If baseline systolic blood pressure was 140-150 mm Hg, additional treatment reduced the risk of all cause mortality (0.87, 0.78 to 0.98), myocardial infarction (0.84, 0.76 to 0.93), and heart failure (0.80, 0.66 to 0.97). If baseline systolic blood pressure was less than 140 mm Hg, however, further treatment increased the risk of cardiovascular mortality (1.15, 1.00 to 1.32), with a tendency towards an increased risk of all cause mortality (1.05, 0.95 to 1.16).  \n Metaregression analyses showed a worse treatment effect with lower baseline systolic blood pressures for cardiovascular mortality (1.15, 1.03 to 1.29 for each 10 mm Hg lower systolic blood pressure) and myocardial infarction (1.12, 1.03 to 1.22 for each 10 mm Hg lower systolic blood pressure). Patterns were similar for attained systolic blood pressure.  \nConclusions  \nAntihypertensive treatment reduces the risk of mortality and cardiovascular morbidity in people with diabetes mellitus and a systolic blood pressure more than 140 mm Hg. If systolic blood pressure is less than 140 mm Hg, however, further treatment is associated with an increased risk of cardiovascular death, with no observed benefit.  "],
+    "population": [
+      "73,738 participants with diabetes mellitus from 49 randomized controlled trials",
+      "Most participants had type 2 diabetes",
+      "Participants included both those from trials exclusively enrolling people with diabetes (24 trials, 47,113 participants) and diabetic subgroups from larger trials (25 trials, 26,625 participants)",
+      "Eligibility required ≥100 participants with diabetes per trial and treatment duration ≥12 months",
+      "Mean follow-up duration was 3.7 years",
+      "Trials predominantly excluded patients with heart failure in stratified analyses",
+      "Most participants were already on one or more antihypertensive agents at baseline",
+      "Generalizability limited to people with type 2 diabetes; limited applicability to type 1 diabetes or treatment-naïve individuals"
+    ],
+    "intervention": [
+      "Any antihypertensive agent (including but not limited to ACE inhibitors, ARBs, calcium channel blockers, diuretics, beta-blockers, renin inhibitors such as aliskiren)",
+      "Intervention included comparisons of active antihypertensive treatment vs. placebo, two antihypertensive agents vs. one, or different blood pressure targets",
+      "Treatment duration ≥12 months",
+      "Mean systolic blood pressure (SBP) reduction in intervention groups was 10.2 mm Hg from baseline"
+    ],
+    "comparator": [
+      "Placebo",
+      "One antihypertensive agent (when intervention was two agents)",
+      "Less intensive blood pressure target (when intervention was a more intensive target)",
+      "Comparator groups received either no active antihypertensive treatment, fewer agents, or a higher blood pressure target, depending on trial design"
+    ],
+    "outcome": [
+      "All-cause mortality (relative risk reported at different baseline and attained SBP levels; e.g., RR 0.89 [95% CI 0.80–0.99] if baseline SBP >150 mm Hg; RR 1.05 [0.95–1.16] if baseline SBP <140 mm Hg)",
+      "Cardiovascular mortality (e.g., RR 0.75 [0.57–0.99] if baseline SBP >150 mm Hg; RR 1.15 [1.00–1.32] if baseline SBP <140 mm Hg)",
+      "Myocardial infarction (e.g., RR 0.74 [0.63–0.87] if baseline SBP >150 mm Hg; no benefit if baseline SBP <140 mm Hg)",
+      "Stroke (e.g., RR 0.77 [0.65–0.91] if baseline SBP >150 mm Hg)",
+      "Heart failure (e.g., RR 0.80 [0.66–0.97] if baseline SBP 140–150 mm Hg)",
+      "End-stage renal disease (e.g., RR 0.82 [0.71–0.94] if baseline SBP >150 mm Hg)",
+      "Non-cardiovascular mortality (no significant effect in any subgroup)",
+      "Adverse events (mentioned as a prespecified outcome but excluded from analysis due to poor reporting in source trials)",
+      "Quality of life (prespecified but excluded due to poor reporting)",
+      "Amputation and blindness (prespecified but not analyzed due to insufficient reporting)",
+      "Metaregression outcomes: change in treatment effect per 10 mm Hg lower baseline SBP (e.g., 15% worse effect on cardiovascular mortality [RR 1.15, 1.03–1.29]; 12% worse effect on myocardial infarction [RR 1.12, 1.03–1.22])",
+      "Time points of assessment: outcomes evaluated over mean follow-up of 3.7 years; specific time points not uniformly reported across trials but based on trial-level event data during follow-up"
+    ]
+  },
+  {
+    "doc_id": "aggarwal2018",
+    "summary": ["Optimal blood pressure (BP) targets for different populations, especially diabetics, remain uncertain after conflicting data on intensive management. We assessed whether a <120 mm Hg systolic target is beneficial and whether certain patient populations differ in response. Individual patient data of 14 094 patients from 2 randomized control trials was pooled. Seven thousand forty patients were assigned to an intensive target of <120 mm Hg and 7054 patients to a standard target of <140 mm Hg in an intention-to-treat analysis. The primary outcome was a composite of myocardial infarction, other acute coronary syndromes, stroke, heart failure, and cardiovascular mortality. Interactions between treatment and baseline characteristics were assessed. Secondary outcomes included nonfatal myocardial infarction, stroke, heart failure, cardiovascular mortality, and overall mortality. Intensive management significantly lowered primary outcome rate (hazard ratio, 0.83; 95% confidence interval, 0.74–0.92; P<0.001). No significant interaction was observed between treatment effect and diabetes mellitus status (P=0.16). Significantly reduced secondary outcomes included stroke (hazard ratio, 0.75; P=0.033) and heart failure (hazard ratio, 0.76; P=0.014). No significant interactions were observed between treatment effect and baseline age, sex, race, cardiovascular disease history, systolic BP, or diastolic BP (P values: 0.40, 0.95, 0.54, 0.18, 0.86, and 0.67, respectively). BP targets of <120 mm Hg improved cardiovascular outcomes. Diabetic patients responded similarly to this intervention, as did those with different age, sex, cardiovascular disease history, baseline BPs, and race. The intensive group had increased risk of intervention-related adverse outcomes (3.97% versus 1.53%; P<0.001). Clinicians should consider <120 mm Hg systolic targets for a variety of patients, including diabetics."],
+    "population": [
+      "14,094 adult patients pooled from SPRINT and ACCORD BP trials",
+      "SPRINT participants: 9,361 patients aged ≥50 years, at increased cardiovascular risk, without diabetes mellitus or prior stroke",
+      "ACCORD BP participants: 4,733 patients aged ≥40 years, with type 2 diabetes mellitus (glycated hemoglobin ≥7.5%), at increased cardiovascular risk, serum creatinine ≤1.5 mg/dL",
+      "Overall pooled population: mean age 66.0 years, 61.3% male, 58.6% white, mean baseline BP 139.5/77.4 mm Hg, mean BMI 30.5",
+      "44.4% never smokers, 13.2% current smokers",
+      "Randomized to either intensive (n=7,040) or standard (n=7,054) BP target groups with no significant baseline differences in age, sex, systolic BP, or diastolic BP between groups (P=0.99, 0.50, 0.71, 0.60, respectively)"
+    ],
+    "intervention": [
+      "Intensive systolic blood pressure target of <120 mm Hg",
+      "Achieved mean systolic BP of 121.8±14.7 mm Hg at 1 year and 120.3±14.6 mm Hg at study end",
+      "Antihypertensive therapy regimen individualized per trial protocols to achieve target"
+    ],
+    "comparator": [
+      "Standard systolic blood pressure target of <140 mm Hg",
+      "Achieved mean systolic BP of 134.8±14.0 mm Hg at 1 year and 134.1±14.3 mm Hg at study end",
+      "Antihypertensive therapy regimen per standard clinical practice to achieve target"
+    ],
+    "outcome": [
+      "Primary outcome: composite of myocardial infarction, other acute coronary syndromes, stroke, heart failure, and cardiovascular mortality (HR 0.83; 95% CI 0.74–0.92; P<0.001)",
+      "Secondary outcomes: nonfatal myocardial infarction (HR 0.85; 95% CI 0.71–1.02; P=0.088), stroke (HR 0.75; 95% CI 0.58–0.98; P=0.033), heart failure (HR 0.76; 95% CI 0.61–0.95; P=0.014), cardiovascular mortality (HR 0.80; 95% CI 0.61–1.05; P=0.103), overall mortality (HR 0.87; 95% CI 0.75–1.02; P=0.078)",
+      "Safety outcome: intervention-related serious adverse events defined as composite of hypotension, syncope, and acute renal injury (3.97% in intensive group vs. 1.53% in standard group; P<0.001)",
+      "All outcomes assessed via intention-to-treat analysis using Cox proportional hazards models stratified by clinical site/network, with time-to-event analysis and censoring accounted for",
+      "Outcomes evaluated at study end (median follow-up not explicitly stated but consistent with original SPRINT and ACCORD trial durations)"
+    ]
+  },
+  {
+    "doc_id": "bakris2010",
+    "summary": ["Background\n The Avoiding Cardiovascular Events through Combination Therapy in Patients Living with Systolic Hypertension (ACCOMPLISH) trial showed that initial antihypertensive therapy with benazepril plus amlodipine was superior to benazepril plus hydrochlorothiazide in reducing cardiovascular morbidity and mortality. We assessed the effects of these drug combinations on progression of chronic kidney disease. \nMethods \nACCOMPLISH was a double-blind, randomised trial undertaken in five countries (USA, Sweden, Norway, Denmark, and Finland). 11 506 patients with hypertension who were at high risk for cardiovascular events were randomly assigned via a central, telephone-based interactive voice response system in a 1:1 ratio to receive benazepril (20 mg) plus amlodipine (5 mg; n=5744) or benazepril (20 mg) plus hydrochlorothiazide (12·5 mg; n=5762), orally once daily. Drug doses were force-titrated for patients to attain recommended blood pressure goals. Progression of chronic kidney disease, a prespecified endpoint, was defined as doubling of serum creatinine concentration or end-stage renal disease (estimated glomerular filtration rate <15 mL/min/1.73 m2 or need for dialysis). Analysis was by intention to treat (ITT). This trial is registered with ClinicalTrials.gov, number NCT00170950. \nFindings\n The trial was terminated early (mean follow-up 2·9 years [SD 0·4]) because of superior e ffi cacy of benazepril plus amlodipine compared with benazepril plus hydrochlorothiazide. At trial completion, vital status was not known for 143 (1%) patients who were lost to follow-up (benazepril plus amlodipine, n=70; benazepril plus hydrochlorothiazide, n=73). All randomised patients were included in the ITT analysis. There were 113 (2·0%) events of chronic kidney disease progression in the benazepril plus amlodipine group compared with 215 (3·7%) in the benazepril plus hydrochlorothiazide group (HR 0·52, 0·41–0·65, p<0·0001). The most frequent adverse event in patients with chronic kidney disease was peripheral oedema (benazepril plus amlodipine, 189 of 561, 33·7%; benazepril plus hydrochlorothiazide, 85 of 532, 16·0%). In patients with chronic kidney disease, angio-oedema was more frequent in the benazepril plus amlodipine group than in the benazepril plus hydrochlorothiazide group. In patients without chronic kidney disease, dizziness, hypokalaemia, and hypotension were more frequent in the benazepril plus hydrochlorothiazide group than in the benazepril plus amlodipine group. \nInterpretation\n Initial antihypertensive treatment with benazepril plus amlodipine should be considered in preference to benazepril plus hydrochlorothiazide since it slows progression of nephropathy to a greater extent. "],
+    "population": [
+      "14,094 adult patients pooled from SPRINT and ACCORD BP trials",
+      "SPRINT participants: 9,361 patients aged ≥50 years, at increased cardiovascular risk, without diabetes mellitus or prior stroke",
+      "ACCORD BP participants: 4,733 patients aged ≥40 years, with type 2 diabetes mellitus (glycated hemoglobin ≥7.5%), at increased cardiovascular risk, serum creatinine ≤1.5 mg/dL",
+      "Overall pooled population: mean age 66.0 years, 61.3% male, 58.6% white, mean baseline BP 139.5/77.4 mm Hg, mean BMI 30.5",
+      "44.4% never smokers, 13.2% current smokers",
+      "Randomized to either intensive (n=7,040) or standard (n=7,054) BP target groups with no significant baseline differences in age, sex, systolic BP, or diastolic BP between groups (P=0.99, 0.50, 0.71, 0.60, respectively)"
+    ],
+    "intervention": [
+      "Intensive systolic blood pressure target of <120 mm Hg",
+      "Achieved mean systolic BP of 121.8±14.7 mm Hg at 1 year and 120.3±14.6 mm Hg at study end",
+      "Antihypertensive therapy regimen individualized per trial protocols to achieve target"
+    ],
+    "comparator": [
+      "Standard systolic blood pressure target of <140 mm Hg",
+      "Achieved mean systolic BP of 134.8±14.0 mm Hg at 1 year and 134.1±14.3 mm Hg at study end",
+      "Antihypertensive therapy regimen per standard clinical practice to achieve target"
+    ],
+    "outcome": [
+      "Primary outcome: composite of myocardial infarction, other acute coronary syndromes, stroke, heart failure, and cardiovascular mortality (HR 0.83; 95% CI 0.74–0.92; P<0.001)",
+      "Secondary outcomes: nonfatal myocardial infarction (HR 0.85; 95% CI 0.71–1.02; P=0.088), stroke (HR 0.75; 95% CI 0.58–0.98; P=0.033), heart failure (HR 0.76; 95% CI 0.61–0.95; P=0.014), cardiovascular mortality (HR 0.80; 95% CI 0.61–1.05; P=0.103), overall mortality (HR 0.87; 95% CI 0.75–1.02; P=0.078)",
+      "Safety outcome: intervention-related serious adverse events defined as composite of hypotension, syncope, and acute renal injury (3.97% in intensive group vs. 1.53% in standard group; P<0.001)",
+      "All outcomes assessed via intention-to-treat analysis using Cox proportional hazards models stratified by clinical site/network, with time-to-event analysis and censoring accounted for",
+      "Outcomes evaluated at study end (median follow-up not explicitly stated but consistent with original SPRINT and ACCORD trial durations)"
+    ]
+  }
+]
+

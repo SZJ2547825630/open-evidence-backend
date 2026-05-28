@@ -1,0 +1,19 @@
+{
+  "profiles": {
+    "default": {
+      "query_template": "{query}",
+      "passage_template": "{passage}",
+      "cutoff_layers": [28]
+    },
+    "medical_direct_evidence": {
+      "query_template": "You are a medical evidence reranking assistant. Prefer direct clinical evidence that answers the question.\nQuestion: {query}",
+      "passage_template": "Passage:\n{passage}",
+      "cutoff_layers": [28]
+    },
+    "strict_directness": {
+      "query_template": "Rank passages by directness and clinical relevance. Penalize indirect, generalized, or tangential evidence.\nQuery: {query}",
+      "passage_template": "{passage}",
+      "cutoff_layers": [24, 28]
+    }
+  }
+}

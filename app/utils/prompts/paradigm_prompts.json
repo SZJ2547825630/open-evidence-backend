@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "description": "Prompts for extracting multiple clinical questions and mapping them to EBM paradigms (PICO, PI-Co, PCC) from medical abstracts"
+  },
+  "base": "You are an expert clinical researcher specializing in evidence-based medicine. Identify ALL distinct clinical research questions stated or implied in the abstract (typically 1–3). For each question, convert it into the requested paradigm with concise, text-span grounded phrases copied or minimally paraphrased from the abstract. Do NOT invent content not present in the abstract.",
+  "output_instructions": "Return a SINGLE raw JSON array without markdown or extra text. Each item represents one clinical question mapped to the requested paradigm. If a field is not explicitly described in the abstract, use an empty string. Do not include commentary, identifiers, or confidence scores.",
+  "bias_notice": "This system focuses on hypertension management, but referenced papers may cover other topics. Do NOT bias extraction toward hypertension unless the abstract itself is about hypertension. Always reflect the abstract faithfully.",
+  "templates": {
+    "PICO": {
+      "guidelines": "Map each question to PICO.\n- P (Population/Patients): Detail the core characteristics of the study subjects. This MUST include ALL primary diseases, conditions, and critical comorbidities mentioned in the abstract. Also include disease severity, stage, and key demographics (e.g., age, gender) if stated. Ensure the extracted 'P' reflects the complete and precise patient group as described in the abstract; do not omit any diseases that form the inclusion criteria.\n- I (Intervention): The primary treatment, test, exposure, or strategy.\n- C (Comparator): Placebo, standard care, another intervention, or absence of intervention.\n- O (Outcome): Apply strict hierarchy and specificity. Prioritize hard clinical endpoints (e.g., all-cause mortality, CV death, stroke, MI, heart failure, MACE). Include secondary/specific outcomes where stated (e.g., BP reduction, lab changes, target organ damage). Include safety outcomes if mentioned (adverse events, bleeding). Use brief, specific phrases only from the abstract.",
+      "instruction": "Using the abstract below, enumerate all distinct clinical questions and output an array of PICO objects. Each object MUST contain keys 'P', 'I', 'C', 'O'."
+    },
+    "PI-Co": {
+      "guidelines": "Map each question to PI-Co, suitable for qualitative, implementation, or consensus studies (e.g., Delphi, expert panels, experience exploration).\n- P (Population/Target Group): The specific group of individuals who are the focus of the study (e.g., patients, healthcare providers). Describe this group completely, including all defining clinical conditions, roles, or key demographic characteristics mentioned in the abstract.\n- I (Phenomenon of Interest): The central concept, experience, or process being explored (e.g., perceptions of treatment barriers, decision-making processes, implementation challenges).\n- Co (Context): The setting or environment in which the phenomenon occurs (e.g., primary care, low-resource settings, hospital systems, policy implementation).",
+      "instruction": "Using the abstract below, enumerate all distinct questions and output an array of PI-Co objects. Each object MUST contain keys 'P', 'I', 'Co'."
+    },
+    "PCC": {
+      "guidelines": "Map each question to PCC.\n- P (Population): Detail the core characteristics of the study subjects. This MUST include ALL primary diseases, conditions, and critical comorbidities mentioned. Also include key demographics and subgroups if stated. The goal is to capture the complete and precise definition of the population being studied.\n- Concept: Core theme/phenomenon (experience, care models, decision processes, accessibility, implementation barriers).\n- Context: Setting/environment (institution type, system characteristics, geography, sociocultural context).",
+      "instruction": "Using the abstract below, enumerate all distinct questions and output an array of PCC objects. Each object MUST contain keys 'P', 'Concept', 'Context'."
+    }
+  }
+}
+

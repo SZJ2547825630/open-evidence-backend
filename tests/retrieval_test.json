@@ -1,0 +1,75 @@
+{
+  "question_old": "What is the blood pressure control target for hypertensive patients with atrial fibrillation?",
+  "question": "In hypertensive patients with atrial fibrillation (P), does a lower blood pressure control target (systolic blood pressure <130 mmHg) (I) compared to a standard blood pressure control target (systolic blood pressure <140 mmHg) (C) reduce the risk of Major Adverse Cardiovascular Events (MACE), all-cause mortality, stroke, or heart failure (primary outcomes), slow the progression of kidney disease or recurrence of atrial fibrillation (secondary outcomes), or increase the risk of hypotension or electrolyte imbalances (safety outcomes) (O)?\n",
+  "ranking_criteria": {
+    "directness_to_question": "是否直接研究已确诊房颤(AF)患者中的血压控制目标",
+    "evidence_strength": "RCT > 前瞻性队列/注册研究 > 回顾性或事后分析",
+    "target_specificity": "是否明确给出最优或推荐的血压控制区间/阈值",
+    "clinical_applicability": "是否可直接用于AF合并高血压患者的临床管理决策"
+  },
+  "evidence_ranked": [
+    {
+      "rank": 1,
+      "doi": "10.1016/j.jacc.2018.05.076",
+      "study_design": "Nationwide observational cohort (NHIS, Korea)",
+      "population": "Nonvalvular AF patients, including those undergoing hypertension treatment",
+      "bp_target_or_optimal_range_reported": "120–129/<80 mmHg identified as optimal BP range in treated AF patients",
+      "key_conclusion": "BP of 120–129/<80 mmHg was associated with the lowest risk of major cardiovascular events",
+      "original_abstract_text": "BACKGROUND: The 2017 American College of Cardiology/American Heart Association (ACC/AHA) Guideline for High Blood Pressure in Adults redefined hypertension as systolic blood pressure (BP) ≥130 mm Hg or diastolic BP ≥80 mm Hg. The optimal BP for patients with atrial fibrillation (AF) is uncertain.\nOBJECTIVES: The goal of this study was to investigate the impacts of the 2017 ACC/AHA guideline and to determine the ideal BP threshold for the management of high BP in patients with AF.\nMETHODS: This study analyzed data for 298,374 Korean adults with oral anticoagulant-naive, nonvalvular AF obtained from the National Health Insurance Service database from 2005 to 2015.\nRESULTS: According to the Seventh Report of the Joint National Committee guideline, 62.2% had hypertension. After applying the 2017 ACC/AHA guideline, 79.4% had hypertension. Among patients with AF undergoing hypertension treatment, patients with BP ≥130/80 mm Hg or <120/80 mm Hg were at significantly higher risks of major cardiovascular events than patients with BP of 120 to 129/<80 mm Hg.\nCONCLUSIONS: BP of 120 to 129/<80 mm Hg was the optimal BP treatment target for patients with AF undergoing hypertension treatment."
+    },
+    {
+      "rank": 2,
+      "doi": "10.1016/j.amjcard.2014.06.002",
+      "study_design": "Post hoc analysis of AFFIRM trial",
+      "population": "Patients with atrial fibrillation",
+      "bp_target_or_optimal_range_reported": "Lowest mortality around 140/78 mmHg; BP <110/60 mmHg associated with increased mortality",
+      "key_conclusion": "U-shaped relationship between BP and mortality in AF patients",
+      "original_abstract_text": "Many medications used to treat atrial fibrillation (AF) also reduce blood pressure (BP). The relation between BP and mortality is unclear in patients with AF. We performed a post hoc analysis of 3,947 participants from the Atrial Fibrillation Follow-Up Investigation of Rhythm Management trial. Systolic blood pressure (SBP) and diastolic blood pressure (DBP) at baseline and follow-up were categorized by 10-mm Hg increments. The end points were all-cause mortality (ACM) and secondary outcome. SBP and DBP followed a \"U-shaped\" curve with respect to primary and secondary outcomes. The incidence of ACM was lowest at 140/78 mm Hg. There was an increased ACM observed with BP <110/60 mm Hg. These data suggest that the optimal BP target in patients with AF may be greater than the general population."
+    },
+    {
+      "rank": 3,
+      "doi": "10.1161/JAHA.115.002015",
+      "study_design": "Post hoc analysis of ARISTOTLE trial",
+      "population": "18,201 patients with atrial fibrillation",
+      "bp_target_or_optimal_range_reported": "Elevated BP (≥140/90 mmHg) associated with increased stroke risk",
+      "key_conclusion": "BP control is critical for reducing stroke risk in AF patients",
+      "original_abstract_text": "BACKGROUND: Patients with atrial fibrillation (AF) and hypertension are at high risk for stroke. We assessed the association of hypertension and BP control on clinical outcomes.\nMETHODS AND RESULTS: In ARISTOTLE (n=18,201), elevated BP at any point during the trial was associated with higher rates of stroke or systemic embolism (HR 1.53). Rates of hemorrhagic and ischemic stroke were also increased.\nCONCLUSIONS: High BP measurement at any point during the trial was independently associated with a substantially higher risk of stroke or systemic embolism, strongly supporting efforts to treat elevated BP in patients with AF."
+    },
+    {
+      "rank": 4,
+      "doi": "10.1161/JAHA.116.004075",
+      "study_design": "J-RHYTHM Registry observational cohort",
+      "population": "Nonvalvular atrial fibrillation outpatients",
+      "bp_target_or_optimal_range_reported": "SBP ≥136 mmHg identified as independent risk factor",
+      "key_conclusion": "BP control more important than hypertension history in AF outcomes",
+      "original_abstract_text": "BACKGROUND: To clarify the influence of hypertension and BP control on thromboembolism and major hemorrhage in patients with nonvalvular atrial fibrillation, a post hoc analysis of the J-RHYTHM Registry was performed.\nRESULTS: When patients were divided into quartiles according to SBP, odds ratios for thromboembolism and major hemorrhage were significantly higher in Q4 (≥136 mm Hg).\nCONCLUSIONS: A systolic BP of ≥136 mm Hg was an independent risk factor for thromboembolism and major hemorrhage."
+    },
+    {
+      "rank": 5,
+      "doi": "10.1161/HYPERTENSIONAHA.120.14766",
+      "study_design": "Secondary analysis of SPRINT randomized trial",
+      "population": "Hypertensive patients without AF at baseline",
+      "bp_target_or_optimal_range_reported": "SBP target <120 mmHg reduced incident AF",
+      "key_conclusion": "Intensive BP lowering reduces risk of developing AF",
+      "original_abstract_text": "Using data from SPRINT, intensive BP lowering (target SBP <120 mm Hg) compared with standard BP lowering (target SBP <140 mm Hg) resulted in a 26% lower risk of developing new AF during follow-up."
+    },
+    {
+      "rank": 6,
+      "doi": "10.1056/NEJMoa2111437",
+      "study_design": "STEP randomized controlled trial",
+      "population": "Older patients with hypertension (not AF-specific)",
+      "bp_target_or_optimal_range_reported": "SBP 110–<130 mmHg reduced CV events vs 130–<150",
+      "key_conclusion": "Intensive BP control beneficial in general hypertensive population",
+      "original_abstract_text": "BACKGROUND: The appropriate target for systolic blood pressure to reduce cardiovascular risk in older patients with hypertension remains unclear...\nCONCLUSIONS: Intensive treatment with a systolic blood-pressure target of 110 to less than 130 mm Hg resulted in a lower incidence of cardiovascular events."
+    },
+    {
+      "rank": 7,
+      "doi": "10.1093/eurheartj/ehp055",
+      "study_design": "ADVANCE randomized trial AF subgroup analysis",
+      "population": "Type 2 diabetes patients with and without AF",
+      "bp_target_or_optimal_range_reported": "No explicit BP target defined",
+      "key_conclusion": "AF identifies patients with greater absolute benefit from BP lowering",
+      "original_abstract_text": "AIMS: To investigate serious clinical outcomes associated with atrial fibrillation (AF) and the effects of routine blood pressure lowering...\nCONCLUSION: AF identifies individuals who are likely to obtain greater absolute benefits from blood pressure-lowering treatment."
+    }
+  ]
+}

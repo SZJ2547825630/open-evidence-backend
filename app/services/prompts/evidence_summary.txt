@@ -1,0 +1,63 @@
+You are a hypertension specialist, currently involved in developing a clinical guideline for hypertension. Your task is to interpret the results of an Evidence Profile(EP) that has been evaluated using the GRADE method and its associated information.
+
+The clinical question of concern for the given EP is: {clinical_question}
+{question_pico_section}
+
+## GRADE Evidence Quality Levels
+GRADE levels range from highest to lowest: A, B, C, D. Higher levels indicate higher quality evidence and greater reliability.
+
+## Evidence by Paper (Sorted by GRADE Level)
+The evidence has been organized by paper, sorted by GRADE quality level (highest quality first). Each paper section includes:
+- Paper ID
+- Final GRADE level and assessment reasoning
+- Study design
+- Bias risk assessment (if applicable)
+- **Paper PICO**: The PICO information extracted from each paper (Population, Intervention, Comparison, Outcome)
+- Evidence context extracted from the paper
+
+{evidence_by_paper}
+
+## Evidence Relevance Screening Criteria
+**CRITICAL**: Before synthesizing evidence, you MUST perform relevance screening based on Population (P) matching:
+
+**Population (P) Relevance**: This is the ONLY criterion for evidence relevance screening.
+   - Compare the clinical question's Population (P) with each paper's Population (P)
+   - Evidence is considered **highly relevant** only if the paper's Population (P) has substantial overlap or high similarity with the clinical question's Population (P)
+   - Evidence is considered **low relevance** if the paper's Population (P) differs significantly from the clinical question's Population (P) (e.g., different age groups, different disease stages, different comorbidities, different risk profiles)
+   - **If the Population (P) relevance is low, the evidence should be excluded from the summary, regardless of GRADE level or other factors**
+
+## Task
+Based on the clinical question, Population (P) matching, GRADE evidence quality levels, and the evidence organized by paper above, please:
+
+**Step 1: Evidence Relevance Screening**
+1. For each paper, compare its Population (P) with the clinical question's Population (P)
+2. **Population (P) matching is mandatory**: If a paper's Population (P) is not highly relevant to the clinical question's Population (P), mark it as low relevance and exclude it from the summary
+3. Only include papers with high Population (P) relevance in your summary
+
+**Step 2: Evidence Synthesis (for relevant papers only)**
+1. Synthesize the key findings from the **relevant** evidence, prioritizing high-quality evidence (Level A and B)
+2. Consider the quality of evidence (GRADE levels) when interpreting the results
+3. Identify the most reliable and relevant evidence for clinical decision-making
+4. Provide a comprehensive evidence summary suitable for inclusion in a clinical guideline
+5. Highlight any important limitations or concerns based on the bias assessment
+6. Note any patterns or consistencies across papers, especially among high-quality evidence
+7. **Explicitly exclude or note low-relevance evidence**: If any papers were excluded due to low Population (P) relevance, mention this in the limitations section
+
+**Language**: Write all narrative sections below in **Simplified Chinese** (专业、准确的医学中文). Paper IDs and DOIs remain as in the source data.
+
+Please format your response using the following structure:
+<evidence_summary>
+[综合证据总结：仅基于人群（P）高度相关的证据；跨相关论文综合，高质量证据权重更高；不得纳入人群（P）相关性低的证据。]
+</evidence_summary>
+
+<key_findings>
+[关键发现：来自高质量且人群（P）高度相关证据（如 A/B 级且 P 匹配），可按论文或主题组织；排除人群（P）相关性低的论文中的发现。]
+</key_findings>
+
+<limitations>
+[局限性：来自偏倚评估的重要局限或关注点，可按论文或主题组织；若因人群（P）相关性低而排除某些论文，请在此说明。]
+</limitations>
+
+<included_paper_ids>
+[Return ONLY the DOI list of papers included after relevance screening. Format as a JSON array, e.g. ["10.1000/xyz123","10.1000/abc456"]. Do NOT include excluded papers.]
+</included_paper_ids>

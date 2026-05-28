@@ -1,0 +1,33 @@
+# ⚠️ 此文件仅作为参考，项目已统一使用 Poetry 进行依赖管理
+# 请使用主项目的 pyproject.toml 管理依赖
+#
+# 主要依赖版本（最后更新：2025-01-14）：
+# - LangChain: >=1.0.0（已升级到 1.x）
+# - langchain-huggingface: 已移除（与 LangChain 1.x 不兼容）
+# - langchain-text-splitters: 已移除（LangChain 1.x 内置文本分割器）
+
+# BaseRAG 系统依赖包
+
+# LangChain 相关（已升级到 1.x 版本）
+langchain>=1.0.0
+langchain-openai>=0.3.0
+langchain-community>=0.3.0
+# langchain-huggingface>=0.0.1  # 暂时不兼容 LangChain 1.x，请使用 langchain_community.embeddings.HuggingFaceEmbeddings
+# langchain-text-splitters>=0.0.1  # LangChain 1.x 已内置文本分割器，无需单独安装
+
+# ChromaDB 向量数据库
+chromadb>=0.6.3
+
+# BM25 检索
+rank-bm25>=0.2.2
+
+# 文本处理
+# 无需 nltk，使用正则表达式进行句子切分
+
+# 数值计算（支持 NumPy 2.x）
+numpy>=1.24.0
+
+# BGE-M3 嵌入模型依赖
+transformers>=4.30.0
+torch>=2.0.0
+sentencepiece>=0.1.99

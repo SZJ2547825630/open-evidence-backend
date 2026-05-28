@@ -1,0 +1,23 @@
+{
+  "providers": [
+    {
+      "name": "example-provider",
+      "enabled": false,
+      "base_url": "https://api.example.com/v1/rerank",
+      "api_key": "YOUR_RERANK_API_KEY",
+      "model": "bge-reranker-v2-m3",
+      "auth": { "header": "Authorization", "prefix": "Bearer " },
+      "timeout_s": 10,
+      "max_retries": 2,
+      "backoff_s": 0.5,
+      "max_docs_per_request": 100,
+      "max_query_chars": 1024,
+      "max_doc_chars": 8192,
+      "max_concurrency": 5,
+      "retry_after_max_s": 5,
+      "tpm_limit": 250000,
+      "tpm_window_s": 1,
+      "tpm_max_wait_s": 3
+    }
+  ]
+}
